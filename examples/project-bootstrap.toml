@@ -1,0 +1,15 @@
+profile = "balanced"
+headroom_percent = 30
+max_scan_files = 20000
+max_manifest_bytes = 1048576
+knowledge_enabled = true
+selected_skills = []
+
+[backend]
+require_plan = true
+require_tests = true
+
+[frontend]
+require_plan = true
+require_tests = true
+visual_verification = true
