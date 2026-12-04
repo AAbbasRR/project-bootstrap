@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "skills": [
+    {"name":"project-bootstrap","description":"Bootstrap project-scoped Codex guidance and knowledge.","tags":["python","django","react","typescript","nextjs","vite","fullstack"],"dependencies":[],"conflicts":[],"install":"bundled","source":".agents/skills/project-bootstrap"},
+    {"name":"senior-backend-engineering","description":"Project-specific backend implementation and review workflow.","tags":["python","django","drf","postgresql","redis","celery","backend"],"dependencies":[],"conflicts":[],"install":"generated","source":null},
+    {"name":"senior-react-typescript","description":"Project-specific React and TypeScript implementation workflow.","tags":["react","typescript","nextjs","vite","frontend"],"dependencies":[],"conflicts":[],"install":"generated","source":null},
+    {"name":"emil","description":"Externally supplied skill; inspect its source and license before enabling.","tags":["optional"],"dependencies":[],"conflicts":[],"install":"manual","source":null},
+    {"name":"impeccable","description":"Externally supplied skill; inspect its source and license before enabling.","tags":["frontend","ui","optional"],"dependencies":[],"conflicts":[],"install":"manual","source":null},
+    {"name":"taste-skill","description":"Externally supplied design skill; inspect its source and license before enabling.","tags":["frontend","ui","design","optional"],"dependencies":[],"conflicts":[],"install":"manual","source":null},
+    {"name":"ui-ux-pro-max","description":"Externally supplied UI/UX skill; inspect its source and license before enabling.","tags":["frontend","ui","ux","design","optional"],"dependencies":[],"conflicts":[],"install":"manual","source":null}
+  ]
+}
